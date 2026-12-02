@@ -32,7 +32,7 @@ Built using the **Design Science Research Methodology (DSRM)** and a lightweight
 
 ---
 
-## 3. Automated ETL Pipeline (`notebooks/etl_pipeline_gspread.ipynb`)
+## 3. Automated ETL Pipeline (`notebooks/etl_pipeline.ipynb`)
 
 ### A. Extract
 * Automated batch ingestion using `pathlib.Path.glob("*.xlsx")` across 125 regional files, dynamically extracting `tahun` (year) and `provinsi` (province) metadata from standardized filenames.
